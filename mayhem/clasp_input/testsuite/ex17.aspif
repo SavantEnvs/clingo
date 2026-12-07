@@ -1,0 +1,24 @@
+asp 1 0 0
+1 0 1 1 0 0
+1 0 1 2 0 0
+1 0 1 3 0 0
+1 0 1 4 0 0
+1 0 1 5 0 0
+1 0 1 6 0 0
+1 0 1 7 0 0
+1 0 1 8 0 0
+1 0 1 9 0 0
+1 0 1 10 0 0
+1 0 1 11 0 0
+4 10 machine(1) 0
+4 10 machine(2) 0
+4 7 task(a) 0
+4 7 task(b) 0
+4 7 task(c) 0
+4 15 duration(a,1,3) 0
+4 15 duration(a,2,4) 0
+4 15 duration(b,1,1) 0
+4 15 duration(b,2,6) 0
+4 15 duration(c,1,5) 0
+4 15 duration(c,2,5) 0
+0

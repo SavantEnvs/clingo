@@ -1,0 +1,9 @@
+project: savantenvs/clingo
+target: clingo_term
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/clingo_term/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_clingo_term
+    libfuzzer: true
+    timeout: 10

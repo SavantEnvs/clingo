@@ -1,0 +1,4 @@
+* #variable= 2 #constraint= 1 #soft= 1 mincost= 2 maxcost= 2 sumcost= 2
+soft: 3 ;
+[2] +1 x1 >= 1 ;
++1 x1 +1 x2 >= 1 ;
